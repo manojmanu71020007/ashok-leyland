@@ -839,10 +839,10 @@
   "BM003": {
     "status": "Active",
     "rawStatus": "On Time",
-    "soc": 85,
+    "soc": 96,
     "condition": "Good",
     "driver": "Driver Assigned",
-    "updatedAt": "2026-10-27T20:22:04.397Z",
+    "updatedAt": "2026-12-03T09:47:21.890Z",
     "statusTimings": {
       "Delayed": {
         "arrival": "15:10",
@@ -860,10 +860,10 @@
     "operation": "Single Charge Operation",
     "chargingStatus": "Completed",
     "chargerBay": "Bay #1",
-    "socBefore": 85,
-    "socAfter": 85,
-    "fullDutyDistanceKm": 107,
-    "lastChargedTime": "01:51 am",
+    "socBefore": 49,
+    "socAfter": 96,
+    "fullDutyDistanceKm": 122,
+    "lastChargedTime": "03:17 pm",
     "history": [
       {
         "timestamp": "2026-10-02T12:28:05.748Z",
@@ -930,6 +930,12 @@
         "soc": 85,
         "condition": "Good",
         "status": "On Time"
+      },
+      {
+        "timestamp": "2026-12-03T09:47:21.890Z",
+        "soc": 96,
+        "condition": "Good",
+        "status": "On Time"
       }
     ],
     "needsCharging": false,
@@ -940,7 +946,7 @@
     "assignedRouteId": "BM003",
     "assignedRouteDisplay": "Route BM003 - 600F (114.8 km)",
     "assignedRouteShortName": "600F",
-    "blocked": true
+    "blocked": false
   },
   "BUS-03": {
     "status": "Blocked",
@@ -1852,7 +1858,7 @@
     "assignedRouteId": "BM020",
     "assignedRouteDisplay": "Route BM020 - 361C (178.3 km)",
     "assignedRouteShortName": "361C",
-    "blocked": false,
+    "blocked": true,
     "isLocked": false,
     "needsCleaning": false,
     "cleaningCompleted": true,
@@ -9481,7 +9487,6 @@
   },
   "_blockedBuses": [
     "BM001",
-    "BM003",
     "BM010",
     "BM012",
     "BM020",
@@ -9980,7 +9985,7 @@
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
-    "updatedAt": "2026-11-26T09:44:31.929Z",
+    "updatedAt": "2026-12-03T09:47:21.890Z",
     "statusTimings": {
       "Delayed": {
         "arrival": "15:10",
@@ -9998,26 +10003,80 @@
     "operation": "Single Charge Operation",
     "chargingStatus": "Completed",
     "chargerBay": "Bay #1",
-    "socBefore": 100,
-    "socAfter": 100,
-    "fullDutyDistanceKm": 128,
-    "lastChargedTime": "03:14 pm",
+    "socBefore": 49,
+    "socAfter": 96,
+    "fullDutyDistanceKm": 122,
+    "lastChargedTime": "03:17 pm",
     "history": [
       {
-        "timestamp": "2026-10-19T18:23:03.321Z",
+        "timestamp": "2026-10-02T12:28:05.748Z",
+        "soc": 97,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-02T14:09:22.928Z",
+        "soc": 96,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-03T04:45:42.167Z",
+        "soc": 0,
+        "condition": "Good",
+        "status": "Blocked"
+      },
+      {
+        "timestamp": "2026-10-06T11:34:54.866Z",
         "soc": 95,
         "condition": "Good",
         "status": "On Time"
       },
       {
-        "timestamp": "2026-10-23T16:41:24.070Z",
-        "soc": 91,
+        "timestamp": "2026-10-06T12:16:50.789Z",
+        "soc": 47,
         "condition": "Good",
         "status": "On Time"
       },
       {
-        "timestamp": "2026-11-26T09:44:31.929Z",
-        "soc": 100,
+        "timestamp": "2026-10-07T14:19:25.355Z",
+        "soc": 83,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-07T14:26:24.390Z",
+        "soc": 83,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-24T01:53:14.107Z",
+        "soc": 84,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-26T13:53:40.124Z",
+        "soc": 84,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-27T20:18:03.247Z",
+        "soc": 85,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-10-27T20:22:04.397Z",
+        "soc": 85,
+        "condition": "Good",
+        "status": "On Time"
+      },
+      {
+        "timestamp": "2026-12-03T09:47:21.890Z",
+        "soc": 96,
         "condition": "Good",
         "status": "On Time"
       }
@@ -10515,18 +10574,18 @@
       "assignedRouteDisplay": "Route BM003 - 600F (114.8 km)",
       "routeCategory": "COMPLEX",
       "timeSlot": "EXTREME_PEAK",
-      "busCategory": "B",
+      "busCategory": "A",
       "allowedCategories": [
         "A"
       ],
-      "matrixCompliant": false,
-      "soc": 85,
+      "matrixCompliant": true,
+      "soc": 96,
       "condition": "Good",
       "driver": "Driver Assigned",
-      "estimatedRangeKm": 107,
-      "fullDutyDistanceKm": 107,
+      "estimatedRangeKm": 122,
+      "fullDutyDistanceKm": 122,
       "operationMode": "Single Charge Operation",
-      "blocked": true
+      "blocked": false
     },
     "BM004": {
       "uniqueId": "BM004",
@@ -14269,18 +14328,18 @@
       "assignedRouteDisplay": "Route BM003 - 600F (114.8 km)",
       "routeCategory": "COMPLEX",
       "timeSlot": "EXTREME_PEAK",
-      "busCategory": "B",
+      "busCategory": "A",
       "allowedCategories": [
         "A"
       ],
-      "matrixCompliant": false,
-      "soc": 85,
+      "matrixCompliant": true,
+      "soc": 96,
       "condition": "Good",
       "driver": "Driver Assigned",
-      "estimatedRangeKm": 107,
-      "fullDutyDistanceKm": 107,
+      "estimatedRangeKm": 122,
+      "fullDutyDistanceKm": 122,
       "operationMode": "Single Charge Operation",
-      "blocked": true
+      "blocked": false
     },
     "BM004": {
       "uniqueId": "BM004",
@@ -18121,7 +18180,6 @@
   },
   "_blockedRouteIds": [
     "BM001",
-    "BM003",
     "BM010",
     "BM012",
     "BM020",
@@ -18210,19 +18268,19 @@
       "bmNumber": "BM003",
       "routeCategory": "COMPLEX",
       "timeSlot": "EXTREME_PEAK",
-      "busCategory": "B",
+      "busCategory": "A",
       "allowedCategories": [
         "A"
       ],
-      "matrixCompliant": false,
-      "soc": 85,
+      "matrixCompliant": true,
+      "soc": 96,
       "condition": "Good",
       "driver": "Driver Assigned",
-      "estimatedRangeKm": 107,
-      "fullDutyDistanceKm": 107,
+      "estimatedRangeKm": 122,
+      "fullDutyDistanceKm": 122,
       "operationMode": "Single Charge Operation",
       "gtfsDistanceKm": 114.75,
-      "blocked": true
+      "blocked": false
     },
     "BM004": {
       "assignedVehicle": "BM004",
@@ -20706,14 +20764,6 @@
       "startTime": "01:55 pm, 03 Dec 2026",
       "startTimestamp": 1796286337150,
       "bmNumber": "BM002"
-    },
-    {
-      "bm": "BM003",
-      "reg": "KA51AH2423",
-      "depot": "1",
-      "page": "charging",
-      "startTime": "03:16 pm, 03 Dec 2026",
-      "startTimestamp": 1796291166517
     }
   ],
   "_depotAssignments": {
@@ -21132,7 +21182,7 @@
       "needsCleaning": false,
       "cleaningCompleted": true,
       "status": "available",
-      "chargingCompletedAt": "01:51 am, 28 Oct 2026"
+      "chargingCompletedAt": "03:17 pm, 03 Dec 2026"
     },
     "BM004": {
       "bm": "BM004",
@@ -21934,6 +21984,29 @@
     "make": "Ashok Leyland"
   },
   "_chargingHistory": [
+    {
+      "id": "charg_1796291234379",
+      "bm": "BM003",
+      "reg": "KA51AH2423",
+      "depot": "1",
+      "processType": "Depot Fast Plug-in Charging",
+      "startTime": "03:16 pm, 03 Dec 2026",
+      "unlockTime": "03:17 pm, 03 Dec 2026",
+      "duration": "1 mins",
+      "startSoc": "49%",
+      "finalSoc": "96%",
+      "socBef": 49,
+      "socAft": 96,
+      "delta": 47,
+      "chargerBay": "Bay #1",
+      "chargingStatus": "Completed",
+      "status": "Completed",
+      "clearanceState": "✅ High Range Fleet Category A (Single Charge Ready)",
+      "remarks": "Fast charging completed. BMS cleared for dispatch.",
+      "timeStr": "03:17 pm",
+      "dateStr": "03 Dec 2026",
+      "fullDutyKm": 122
+    },
     {
       "id": "charg_1795686522696",
       "bm": "BM020",
@@ -32739,7 +32812,7 @@
     "bmNumber": "BM1994",
     "busNumber": "600F",
     "regNo": "KA01MS1994",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32771,7 +32844,7 @@
     "bmNumber": "BM1995",
     "busNumber": "600F",
     "regNo": "KA02MS1995",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32803,7 +32876,7 @@
     "bmNumber": "BM1996",
     "busNumber": "600F",
     "regNo": "KA03MS1996",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32839,7 +32912,7 @@
     "bmNumber": "BM1997",
     "busNumber": "600F",
     "regNo": "KA04MS1997",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32871,7 +32944,7 @@
     "bmNumber": "BM1998",
     "busNumber": "600F",
     "regNo": "KA05MS1998",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32903,7 +32976,7 @@
     "bmNumber": "BM1999",
     "busNumber": "600F",
     "regNo": "KA06MS1999",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32935,7 +33008,7 @@
     "bmNumber": "BM2000",
     "busNumber": "600F",
     "regNo": "KA07MS2000",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32967,7 +33040,7 @@
     "bmNumber": "BM2001",
     "busNumber": "600F",
     "regNo": "KA08MS2001",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -32999,7 +33072,7 @@
     "bmNumber": "BM2002",
     "busNumber": "600F",
     "regNo": "KA09MS2002",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
@@ -33031,7 +33104,7 @@
     "bmNumber": "BM2004",
     "busNumber": "600F",
     "regNo": "KA10MS2004",
-    "status": "Deleted",
+    "status": "Active",
     "soc": 100,
     "condition": "Good",
     "driver": "Driver Assigned",
