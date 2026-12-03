@@ -20697,7 +20697,16 @@
   },
   "_swapLog": [],
   "_allocatedDuties": [],
-  "_lockedBuses": [],
+  "_lockedBuses": [
+    {
+      "bm": "BM002",
+      "reg": "KA51AH2434",
+      "depot": "1",
+      "page": "cleaning",
+      "startTime": "01:55 pm, 03 Dec 2026",
+      "startTimestamp": 1796286337150
+    }
+  ],
   "_depotAssignments": {
     "BM001": "Chandapura (BMT-32)",
     "BM002": "1",
