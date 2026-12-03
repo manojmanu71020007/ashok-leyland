@@ -20755,17 +20755,7 @@
   },
   "_swapLog": [],
   "_allocatedDuties": [],
-  "_lockedBuses": [
-    {
-      "bm": "BM002",
-      "reg": "KA51AH2434",
-      "depot": "1",
-      "page": "cleaning",
-      "startTime": "01:55 pm, 03 Dec 2026",
-      "startTimestamp": 1796286337150,
-      "bmNumber": "BM002"
-    }
-  ],
+  "_lockedBuses": [],
   "_depotAssignments": {
     "BM001": "Chandapura (BMT-32)",
     "BM002": "1",
@@ -21168,11 +21158,10 @@
       "routeCompleted": false,
       "needsCharging": false,
       "chargingCompleted": true,
-      "chargingCompletedAt": "10:00 AM, 24 Oct 2026",
       "needsCleaning": false,
       "cleaningCompleted": true,
-      "cleaningCompletedAt": "10:00 AM, 24 Oct 2026",
-      "status": "available"
+      "status": "available",
+      "cleaningCompletedAt": "03:18 pm, 03 Dec 2026"
     },
     "BM003": {
       "bm": "BM003",
@@ -22643,6 +22632,23 @@
     "busNumber": "600F"
   },
   "_cleaningHistory": [
+    {
+      "id": "clean_1796291296420",
+      "bm": "BM002",
+      "reg": "KA51AH2434",
+      "depot": "1",
+      "processType": "Interior & Exterior Bus Cleaning",
+      "startTime": "01:55 pm, 03 Dec 2026",
+      "unlockTime": "03:18 pm, 03 Dec 2026",
+      "duration": "83 mins",
+      "interiorClean": true,
+      "exteriorClean": true,
+      "status": "Completed",
+      "remarks": "Interior sanitization and exterior pressure wash verified.",
+      "bay": "Cleaning Lane #1",
+      "timeStr": "03:18 pm",
+      "dateStr": "03 Dec 2026"
+    },
     {
       "id": "clean_1795686553001",
       "bm": "BM020",
