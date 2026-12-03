@@ -20704,7 +20704,16 @@
       "depot": "1",
       "page": "cleaning",
       "startTime": "01:55 pm, 03 Dec 2026",
-      "startTimestamp": 1796286337150
+      "startTimestamp": 1796286337150,
+      "bmNumber": "BM002"
+    },
+    {
+      "bm": "BM003",
+      "reg": "KA51AH2423",
+      "depot": "1",
+      "page": "charging",
+      "startTime": "03:16 pm, 03 Dec 2026",
+      "startTimestamp": 1796291166517
     }
   ],
   "_depotAssignments": {
